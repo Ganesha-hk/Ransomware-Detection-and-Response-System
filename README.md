@@ -2,6 +2,16 @@
 
 RDRS is a local educational detector for ransomware-like file activity. It monitors configured folders, calculates an explainable threat score, records incidents and copies evidence without modifying source files.
 
+> [!WARNING]
+> **For educational and authorized testing only — simulated activity only.** RDRS and its simulator are intended for learning detection concepts inside your own controlled lab, not for use on systems without permission.
+
+## ⚠️ Disclaimer — Authorized & Simulated Testing Only
+
+- **Simulated testing only:** RDRS uses a **safe simulator** that generates benign, reversible file activity patterns resembling ransomware behaviour. **No real ransomware** is included, built, or executed anywhere in this project.
+- **Strictly authorized use:** Use and test this project **only on systems, containers, and folders you own or have explicit authorization to test** (ideally an isolated VM, Docker container, or disposable test directory). Never run experiments on production systems, shared machines, or third-party data without permission.
+- **Educational scope:** RDRS is an educational detection-and-response prototype, not a certified enterprise EDR or backup solution, and it is not guaranteed to detect real-world ransomware.
+- **No liability:** The software is provided **as is**, without warranty. You are responsible for backing up your data and for ensuring all use complies with applicable laws and organizational policies. See [LICENSE](LICENSE).
+
 Live app: https://rdrs-ganesha-demo.onrender.com/
 
 Repository: https://github.com/Ganesha-hk/Ransomware-Detection-and-Response-System

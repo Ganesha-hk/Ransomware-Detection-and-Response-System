@@ -2,6 +2,12 @@
 
 RDRS is a local educational detector for ransomware-like file activity. It monitors configured folders, calculates an explainable threat score, records incidents and copies evidence without modifying source files.
 
+Live app: https://rdrs-ganesha-demo.onrender.com/
+
+Repository: https://github.com/Ganesha-hk/Ransomware-Detection-and-Response-System
+
+Clone this repository (`git clone https://github.com/Ganesha-hk/Ransomware-Detection-and-Response-System.git`) and run the commands below from the repository root.
+
 ## Requirements
 
 - Docker with Docker Compose, and Python 3 for the launcher and safe simulator; or
@@ -104,7 +110,7 @@ Validated on Linux on 21 October 2026 using a separate checkout containing only 
 - Fresh Python virtual environment dependency installation, `pip check`, native startup and sign-up route.
 - Local development suite: 67 tests passed, 95% application coverage; Ruff and JavaScript syntax checks passed. Upstream deprecation warnings remain.
 
-The repository contains runtime source and setup files; local test fixtures and submission material are maintained separately. These checks cover the tested Linux environment, not every operating system or hosting configuration.
+The repository contains runtime source, setup files, and automated tests together with their required `evidence/reports/local-demonstration.json` fixture. These checks cover the tested Linux environment, not every operating system or hosting configuration.
 
 ### Readable business files and known simulator process
 
@@ -146,3 +152,17 @@ not replaced with synthetic values. History starts again when monitoring restart
 CPU is summed across visible processes and may exceed 100% on multiple cores.
 File simulations primarily exercise filesystem detection and need not produce a
 large CPU spike.
+
+## Run the included tests
+
+From this source-code folder, activate a virtual environment and run:
+
+```bash
+pip install -r requirements-dev.txt
+python -m pytest --cov=app --cov-report=term-missing --cov-report=html --cov-report=xml
+ruff check .
+```
+
+Latest verified run on Linux: **69 tests passed (94% application coverage)** and Ruff checks passed.
+
+The Verified setup numbers above describe an earlier environment run. Run the commands above to reproduce the test suite and coverage summary on your machine.
